@@ -1,0 +1,28 @@
+name: Verify analyzer
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Build and run tests
+        run: mvn --batch-mode verify
+      - name: Generate the sample analysis
+        run: |
+          java -jar target/build-analyzer.jar analyze \
+            --log examples/cases/test-failure/maven.log \
+            --reports examples/cases/test-failure/reports \
+            --out results/sample-report.md
+          cat results/sample-report.md >> "$GITHUB_STEP_SUMMARY"

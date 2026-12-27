@@ -1,0 +1,4 @@
+[INFO] Running the integration-test goal
+[ERROR] The worker VM was sent SIGKILL by the runner after crossing its memory limit.
+[ERROR] The test subprocess terminated before writing a report.
+[INFO] BUILD FAILURE

@@ -1,0 +1,3 @@
+[INFO] Running demo.CartTest
+[ERROR] CartTest.emptyCartHasZeroBalance:82 AssertionFailedError: expected: <0> but was: <40>
+[INFO] BUILD FAILURE

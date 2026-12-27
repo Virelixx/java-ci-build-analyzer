@@ -1,0 +1,3 @@
+<testsuite name="demo.TimingTest">
+  <testcase classname="demo.TimingTest" name="resultArrivesBeforeTimeout"/>
+</testsuite>

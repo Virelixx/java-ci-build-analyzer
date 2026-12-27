@@ -1,0 +1,17 @@
+JAVA CI BUILD ANALYZER
+
+1. Extract the entire ZIP to a writable folder on Windows.
+2. Open the extracted Java-CI-Build-Analyzer folder.
+3. Double-click START-WINDOWS.cmd and leave the window open.
+
+The first run checks for Java and Maven, installs Ollama if needed, and downloads
+a local AI model of about 1 GB. The launcher then opens results\demo-report.md.
+An existing working installation is reused. The first run needs internet access.
+
+Optional next steps
+- RUN-RULES-ONLY.cmd runs the same sample using Java rules.
+- START-ADVANCED.cmd starts the Java server and its local PostgreSQL database.
+  Leave that window open and double-click DEMO-QUEUE.cmd in a second window.
+- REBUILD.cmd tests and rebuilds the Java source after you change it.
+
+Open README.md for the project explanation, source map, benchmark and fresh demo.

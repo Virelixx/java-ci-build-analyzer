@@ -1,0 +1,9 @@
+# case,expected_category
+test-failure,TEST_FAILURE
+javac-symbol,COMPILE_ERROR
+maven-resolution,DEPENDENCY_ERROR
+runner-disk,RUNNER_ERROR
+runner-signal,RUNNER_ERROR
+test-assertion,TEST_FAILURE
+thin-output,UNKNOWN
+clean-build,SUCCESS

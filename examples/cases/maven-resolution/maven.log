@@ -1,0 +1,4 @@
+[INFO] Resolving project dependencies
+[ERROR] Could not resolve dependencies for project demo:inventory:jar:1.0
+[ERROR] Could not resolve artifact demo:inventory-contract:jar:0.4 in local-demo
+[INFO] BUILD FAILURE

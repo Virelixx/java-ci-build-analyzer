@@ -1,0 +1,5 @@
+[INFO] Compiling source files with javac
+[ERROR] COMPILATION ERROR
+[ERROR] /sample/src/main/java/demo/Inventory.java:[17,9] cannot find symbol
+[ERROR]   symbol:   variable availableCount
+[INFO] BUILD FAILURE
